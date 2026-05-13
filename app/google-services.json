@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292734165185",
+    "project_id": "lab5-azrul-4c099",
+    "storage_bucket": "lab5-azrul-4c099.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292734165185:android:6876813c9ccd492824f440",
+        "android_client_info": {
+          "package_name": "com.example.lab5_azrul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUfylAIajlweIE1IiFLtz7b-C9it0AAEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
